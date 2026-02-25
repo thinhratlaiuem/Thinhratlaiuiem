@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hoa rung rinh đáng yêu</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(#fff5f8, #ffeef2);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+        overflow: hidden;
+    }
+
+    .flower {
+        position: relative;
+        width: 120px;
+        height: 120px;
+        animation: sway 3s ease-in-out infinite;
+    }
+
+    .petal {
+        position: absolute;
+        width: 50px;
+        height: 70px;
+        background: pink;
+        border-radius: 50%;
+        top: 10px;
+        left: 35px;
+        transform-origin: bottom center;
+    }
+
+    .petal:nth-child(1) { transform: rotate(0deg); }
+    .petal:nth-child(2) { transform: rotate(60deg); }
+    .petal:nth-child(3) { transform: rotate(120deg); }
+    .petal:nth-child(4) { transform: rotate(180deg); }
+    .petal:nth-child(5) { transform: rotate(240deg); }
+    .petal:nth-child(6) { transform: rotate(300deg); }
+
+    .center {
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        background: #ffcc66;
+        border-radius: 50%;
+        top: 40px;
+        left: 40px;
+        z-index: 2;
+    }
+
+    .stem {
+        width: 6px;
+        height: 100px;
+        background: #6ab04c;
+        border-radius: 3px;
+        margin-top: -10px;
+    }
+
+    @keyframes sway {
+        0%   { transform: rotate(-5deg); }
+        50%  { transform: rotate(5deg); }
+        100% { transform: rotate(-5deg); }
+    }
+
+    .text {
+        margin-top: 20px;
+        font-size: 22px;
+        color: #ff6f91;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-6px); }
+    }
+</style>
+</head>
+<body>
+
+    <div class="flower">
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="center"></div>
+    </div>
+
+    <div class="stem"></div>
+
+    <div class="text">
+        🌸 em bé lành buổi trưa ngon miệng nhé 🌸
+    </div>
+
+</body>
+</html>
